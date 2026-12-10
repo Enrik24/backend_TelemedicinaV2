@@ -1,0 +1,62 @@
+
+annotated-doc==0.0.5
+annotated-types==0.8.0
+anyio==4.14.2
+click==8.4.2
+colorama==0.4.6
+fastapi==0.141.1
+h11==0.16.0
+idna==3.19
+psycopg2-binary==2.9.12
+psycopg[binary]>=3.1.0
+pydantic==2.13.4
+pydantic_core==2.46.4
+starlette==1.6.0
+typing-inspection==0.4.4
+typing_extensions==4.16.0
+uvicorn==0.52.4
+
+# ORM & Migraciones
+sqlalchemy[asyncio]>=2.0.0,<2.2
+greenlet>=3.0
+alembic>=1.13.0
+
+# Variables de entorno y configuración
+python-dotenv>=1.0.0
+pydantic-settings>=2.2.0
+email-validator>=2.0.0
+
+# Almacenamiento S3-compatible (MinIO, Cloudflare R2, S3) para documentos y recetas
+boto3>=1.34.0
+
+# Seguridad, JWT & Hashing
+python-jose[cryptography]>=3.3.0
+cryptography>=41.0.0
+passlib[bcrypt]>=1.7.4
+bcrypt>=4.0.0,<5.0.0
+python-multipart>=0.0.9
+
+# CU16 Recetas digitales: firma Ed25519 (cryptography);
+# canonicalización RFC 8785/JCS mediante biblioteca mantenida `jcs`,
+# PDF y QR implementados con la biblioteca estándar para operar sin
+# dependencias pesadas de PDF/QR.
+# Opcionales (no requeridos): reportlab>=4.0, qrcode>=7.4, pynacl>=1.5
+jcs==0.2.1
+
+# Testing
+httpx>=0.27.0
+pytest>=8.0.0
+aiosqlite>=0.20.0
+
+# Configuracion requerida: crear .env con la base PostgreSQL y ejecutar
+# `alembic upgrade head` antes de iniciar la API.
+openpyxl==3.1.5
+reportlab==5.0.1
+pillow==12.3.0
+google-genai>=2.0.0
+
+# CU17: autenticación de servicio y transporte FCM HTTP v1.
+google-auth>=2.0.0
+requests>=2.28.0
+tzdata>=2024.1
+apscheduler>=3.10.0
